@@ -1,8 +1,8 @@
 window.DASHBOARD_AUTOMATION = {
   mode: "static_mvp",
   statusLabel: "GitHub 自动更新",
-  lastSourceUpdate: "2026-12-14",
-  lastAutomationRunAt: "2026-12-14T17:17:33Z",
+  lastSourceUpdate: "2026-12-21",
+  lastAutomationRunAt: "2026-12-21T08:48:18Z",
   plannedCadence: "GitHub Actions 每周自动更新",
   owner: "Strategy / Research",
   dataContractVersion: "dashboard-data.v1",
